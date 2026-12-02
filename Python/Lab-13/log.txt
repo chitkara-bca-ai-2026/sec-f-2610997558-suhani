@@ -1,0 +1,18 @@
+Lab 13 Reflection :
+
+1. Approach:
+
+Used a list to store inventory items and used if-elif statements to perform required operations.
+
+2. Errors Faced :
+
+- Error 1: Program ran only once instead of running continuously.
+   Fix  :  Realized I forgot to use a "while True" loop just before writing the program.
+
+- Error 2: Invalid choice!
+   Fix  :  Added an "else" to display an error message for choices other than 1-5.
+
+
+3. Output:
+
+Successfully viewed, added, removed, and sorted inventory items through the menu.

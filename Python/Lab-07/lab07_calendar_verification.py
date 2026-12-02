@@ -19,18 +19,18 @@ else:
         leap=False
         reason="Not divisible by 4"
 
-if leap==True:
-    status="LEAP YEAR"
-    feb_days=29
-    year_days=366
-else:
-    status="COMMON YEAR"
-    feb_days=28
-    year_days=365
-print(" ")
-print("---------------------------------------------------")
-print(f"Year: {y}")
-print(f"Status: {status}")
-print(f"Days in Year: {year_days}")
-print(f"Days in February: {feb_days}")
-print(f"Reason: {reason}")
+    if leap==True:
+        status="LEAP YEAR"
+        feb_days=29
+        year_days=366
+    else:
+        status="COMMON YEAR"
+        feb_days=28
+        year_days=365
+    print(" ")
+    print("---------------------------------------------------")
+    print(f"Year: {y}")
+    print(f"Status: {status}")
+    print(f"Days in Year: {year_days}")
+    print(f"Days in February: {feb_days}")
+    print(f"Reason: {reason}")

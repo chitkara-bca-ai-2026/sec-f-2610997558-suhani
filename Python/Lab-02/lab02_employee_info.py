@@ -6,7 +6,7 @@ c=float(input("Enter Salary: "))
 print("Data type:",type(c))
 d=str(input("Enter Department: "))
 print("Data type:",type(d))
-e=bool(input("Is the emplyee active? (yes/no): "))
+e=input("Is the emplyee active? (yes/no): ").lower()=="yes"
 print("Data type:",type(e))
 
 print("--- Emplyee Details ---")
